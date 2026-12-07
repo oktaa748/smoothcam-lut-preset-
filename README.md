@@ -4,10 +4,12 @@ Creative Rec.709 3D LUTs for photo/video color grading.
 
 ## Download LUT
 
-Click the links below to download the `.cube` files:
+Use the download links below. They are set to download the `.cube` file instead of opening its text preview.
 
-- **[Download Leica Inspired LUT](https://raw.githubusercontent.com/oktaa748/smoothcam-lut-preset-/main/SmoothCam_Leica_Inspired_Rec709.cube)**
-- **[Download Hasselblad Inspired LUT](https://raw.githubusercontent.com/oktaa748/smoothcam-lut-preset-/main/SmoothCam_Hasselblad_Inspired_Rec709.cube)**
+- **[Download Leica Inspired LUT (.cube)](https://github.com/oktaa748/smoothcam-lut-preset-/raw/refs/heads/main/SmoothCam_Leica_Inspired_Rec709.cube?download=1)**
+- **[Download Hasselblad Inspired LUT (.cube)](https://github.com/oktaa748/smoothcam-lut-preset-/raw/refs/heads/main/SmoothCam_Hasselblad_Inspired_Rec709.cube?download=1)**
+
+You can also find both `.cube` files in the repository file list below this README.
 
 ## Included Looks
 
